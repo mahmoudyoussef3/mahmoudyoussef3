@@ -1,238 +1,296 @@
-<h1 align="center">Mahmoud Youssef</h1>
 
-<h3 align="center">Flutter Developer | Mobile Application Engineer</h3>
+<div align="center">
 
-<p align="center">
-  Building scalable, reliable, and production-ready mobile applications for iOS and Android.
-</p>
+# Mahmoud Youssef
 
-<p align="center">
-  <a href="https://github.com/mahmoudyoussef3">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/mahmoud-youssef-863b3b21a">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:mahmoudyousse220@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+### Mobile Application Engineer · Flutter Developer
+
+**Engineering scalable mobile experiences. Building products that matter.**
+
+Cairo, Egypt 🇪🇬
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_My_Work-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-youssef-863b3b21a)
+[![Email](https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmoudyousse220@gmail.com)
+
+</div>
 
 ---
+
+## Engineering at a Glance
+
+<div align="center">
+
+| Professional Experience | Published Applications | Platforms |
+| :---: | :---: | :---: |
+| **2+ Years** | **5 Apps** | **iOS & Android** |
+
+</div>
 
 ## About Me
 
-**Flutter Developer with 2+ years of professional experience and 5 production mobile applications published on the App Store and Google Play.**
+I'm a **Mobile Application Engineer** specializing in Flutter and the development of scalable, maintainable, and production-ready mobile applications.
 
-I build and maintain scalable mobile applications for **iOS and Android**, with hands-on experience across application architecture, backend integration, payments, notifications, location services, and native platform features.
+My work goes beyond implementing user interfaces. I focus on transforming business requirements into reliable software products through thoughtful architecture, efficient integrations, and exceptional user experiences.
 
-My engineering approach focuses on:
+Currently, I'm working as a **Flutter Developer at Midas Misr**, contributing to production applications, business-critical workflows, and technical improvements.
 
-* Clean and maintainable architecture
-* SOLID principles and design patterns
-* Feature-first project organization
-* Reliable state management with BLoC/Cubit
-* Performance and efficient data handling
-* Native platform integrations
-* Production releases and application maintenance
-* Building reliable experiences for real-world users
+My experience covers the complete mobile development lifecycle — from architecture and feature implementation to testing, deployment, and production maintenance.
 
-Currently working as a **Flutter Developer at Midas Misr**, contributing to production mobile applications and business-critical features.
+- Building scalable mobile applications for iOS and Android.
+- Designing maintainable, feature-driven software architectures.
+- Integrating complex business workflows and backend services.
+- Developing native platform features and real-time experiences.
+- Delivering and maintaining applications in production.
 
 ---
 
-## Professional Experience
+## Featured Products
 
-### Flutter Developer — Midas Misr
+A selection of products that reflect my experience in mobile engineering, product development, and solving real-world problems.
 
-**May 2025 – Present**
+### 01 — Mishkat Al-Ahadith | مشكاة الأحاديث
 
-Working on production Flutter applications for iOS and Android.
+![Production](https://img.shields.io/badge/Status-In_Production-15803D?style=flat-square)
+![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-**Responsibilities & Contributions**
+**A modern digital experience for accessing Islamic knowledge.**
 
-* Develop and maintain production mobile applications
-* Implement authentication, booking, payment, and service workflows
-* Integrate Firebase Authentication, Firestore, Storage, FCM, Crashlytics, and Analytics
-* Integrate REST APIs and third-party services
-* Implement native Android features and platform integrations
-* Improve application performance, reliability, and user experience
-* Debug and maintain existing production codebases
-* Prepare and manage application releases for App Store and Google Play
-* Contribute to architecture and technical improvements across the codebase
+Mishkat is an Arabic-first Islamic application designed to make authentic Hadith collections accessible through a fast, intuitive, and thoughtfully designed mobile experience.
 
-### Flutter Developer Intern — RASID & Cellula Technologies
+| Product Highlights | Engineering Highlights |
+| --- | --- |
+| 51,000+ Hadiths | Offline-first architecture |
+| Multiple Hadith collections | Optimized local data access |
+| Daily Hadith reminders | Native Android widgets |
+| Prayer times and Qiblah | Scheduled notifications |
+| Arabic-first experience | RTL interface implementation |
+| Accessible Islamic knowledge | Firebase analytics and monitoring |
 
-**2024**
+**Technology**
 
-Worked on Flutter applications and real-world mobile development projects, gaining experience in API integration, application architecture, state management, and collaborative development workflows.
+`Flutter` `Dart` `Clean Architecture` `Cubit` `Hive` `Firebase` `FCM` `Native Android`
 
----
-
-## Selected Projects
-
-### Mishkat Al-Ahadith
-
-**Production Islamic Hadith application for Android**
-
-A modern Arabic-first Hadith application focused on fast access to Islamic knowledge with offline support and native Android integrations.
-
-**Highlights**
-
-* 51,000+ Hadiths across multiple collections
-* Offline-first data access and local caching
-* Daily Hadith notifications
-* Native Android Home Screen Widget
-* Prayer times and Qiblah
-* Arabic RTL interface
-* Firebase integration
-* Crash reporting and analytics
-* Optimized local data access and smooth scrolling
-* Production release and ongoing maintenance
-
-**Tech:**
-`Flutter` `Dart` `Clean Architecture` `Cubit` `Firebase` `Hive` `FCM` `Android Widgets`
+[Google Play](YOUR_MISHKAT_GOOGLE_PLAY_URL)
 
 ---
 
-### Midas Misr — Home Services Marketplace
+### 02 — Midas Misr
 
-**Production mobile application for iOS and Android**
+![Production](https://img.shields.io/badge/Status-In_Production-15803D?style=flat-square)
+![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-A home-services marketplace connecting customers with service providers and managing the complete service booking experience.
+**A production home-services marketplace connecting customers with service professionals.**
 
-The platform supports **7,000+ workers across 100+ agents**.
+The platform supports a service network of **7,000+ workers across 100+ agents**, enabling customers to discover, book, and manage home services.
 
-**Key Areas**
+**Areas of Contribution**
 
-* Authentication and user management
-* Service discovery
-* Booking workflows
-* Payment integrations
-* Push notifications
-* Real-time updates
-* Firebase services
-* Production maintenance and releases
-* Performance and reliability improvements
+- Authentication and customer account management.
+- Service discovery and booking workflows.
+- Payment integrations and transaction experiences.
+- Real-time updates and push notifications.
+- Application performance and production reliability.
+- Cross-platform releases and ongoing maintenance.
 
-**Tech:**
-`Flutter` `Firebase` `Firestore` `FCM` `Crashlytics` `REST APIs` `Payments`
+**Technology**
+
+`Flutter` `Dart` `Firebase` `Firestore` `FCM` `Crashlytics` `REST APIs` `Payment Integrations`
+
+[Google Play](YOUR_MIDAS_GOOGLE_PLAY_URL) · [App Store](YOUR_MIDAS_APP_STORE_URL)
 
 ---
 
-### Moona W Ogra
+### 03 — Easy Way Transportation (EWT)
 
-**Production renovation platform**
+![Ecosystem](https://img.shields.io/badge/Product-Multi_Application_Ecosystem-2563EB?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-Multi_Tenant-7C3AED?style=flat-square)
 
-A mobile platform focused on simplifying renovation planning and cost estimation through dynamic calculations and user-oriented workflows.
+**An integrated transportation ecosystem connecting passengers, captains, transportation offices, and platform administrators.**
 
-**Tech:**
+EWT brings transportation operations, booking management, real-time tracking, and business administration into one connected platform.
+
+#### Platform Ecosystem
+
+| Application | Purpose |
+| --- | --- |
+| Client Application | Trip discovery, seat booking, payments, and live tracking |
+| Captain Application | Trip operations, GPS tracking, and passenger management |
+| Office Dashboard | Routes, trips, reservations, and office operations |
+| Platform Owner Dashboard | Platform administration and SaaS management |
+
+#### Engineering Highlights
+
+- Multi-office and tenant-scoped architecture.
+- Seat reservation and booking lifecycle management.
+- Real-time GPS tracking and location services.
+- Role-based access and data isolation.
+- Payment and subscription workflows.
+- Integration across multiple applications.
+- Scalable, feature-driven application architecture.
+
+**Technology**
+
+`Flutter` `Dart` `Clean Architecture` `Cubit` `REST APIs` `Firebase` `GPS` `Google Maps`
+
+---
+
+### 04 — Moona W Ogra
+
+![Production](https://img.shields.io/badge/Status-In_Production-15803D?style=flat-square)
+
+**A digital solution for renovation planning and cost estimation.**
+
+A mobile platform designed to simplify renovation decisions through dynamic calculations, structured planning, and user-friendly workflows.
+
+**Product Focus**
+
+- Renovation planning and cost estimation.
+- Dynamic calculations and business logic.
+- Simplified user journeys.
+- Backend service integration.
+- Cross-platform mobile development.
+
+**Technology**
+
 `Flutter` `Dart` `REST APIs` `Firebase`
 
 ---
 
-### Easy Way Transportation (EWT)
+## Technical Expertise
 
-**Multi-application transportation platform**
+### Mobile Engineering
 
-A transportation marketplace designed to connect transportation offices, captains, and clients through a unified ecosystem.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
 
-**Applications**
+Cross-platform development · Native Android integrations · Platform channels · Home screen widgets · Responsive interfaces
 
-* Client Application
-* Captain Application
-* Office Dashboard
-* Platform Owner Dashboard
+### Software Architecture
 
-**Key Features**
-
-* Multi-office architecture
-* Route and trip management
-* Seat selection and booking
-* Booking lifecycle management
-* Captain GPS tracking
-* Real-time trip location
-* Role-based access control
-* Office-scoped data access
-* Subscription and SaaS workflows
-
-**Tech:**
-`Flutter` `Dart` `Clean Architecture` `Cubit` `GPS` `REST APIs`
-
----
-
-
-## Technical Skills
-
-### Mobile Development
-
-`Flutter` `Dart` `Android` `iOS` `Android SDK` `Platform Channels` `Native Android` `Home Screen Widgets` `Responsive UI`
-
-### Architecture & Design
-
-`Clean Architecture` `SOLID` `OOP` `Repository Pattern` `Dependency Injection` `Design Patterns` `Feature-First Architecture` `MVVM`
+`Clean Architecture` `SOLID` `OOP` `Design Patterns` `MVVM` `Repository Pattern` `Dependency Injection` `Feature-First Architecture`
 
 ### State Management
 
 `BLoC` `Cubit` `Provider`
 
-### Backend & APIs
+### Backend & Cloud Services
 
-`REST APIs` `Firebase` `Firestore` `Firebase Authentication` `Firebase Storage` `Supabase` `PostgreSQL`
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-### Networking & Integrations
+`REST APIs` `Firestore` `Authentication` `Cloud Storage` `FCM` `Crashlytics` `Analytics`
 
-`Dio` `Retrofit` `Google Maps` `GPS` `Location Services` `Stripe` `Paymob` `Gemini AI`
+### Integrations & Platform Capabilities
 
-### Local Storage
+| Domain | Technologies |
+| --- | --- |
+| Networking | Dio, Retrofit, REST APIs |
+| Payments | Stripe, Paymob |
+| Location | Google Maps, GPS, Location Services |
+| Local Storage | Hive, SQLite, SharedPreferences, Secure Storage |
+| Notifications | FCM, Local Notifications, Scheduled Notifications |
+| AI Integration | Gemini AI |
+| Native Features | Android SDK, Platform Channels, Android Widgets |
 
-`Hive` `SQLite` `SharedPreferences` `Flutter Secure Storage`
+### DevOps & Application Delivery
 
-### Notifications
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=flat-square&logo=fastlane&logoColor=white)
+![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)
+![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)
 
-`Firebase Cloud Messaging` `Local Notifications` `Scheduled Notifications`
-
-### DevOps & Release
-
-`Git` `GitHub Actions` `Fastlane` `Shorebird` `Flutter Flavors` `App Store Connect` `Google Play Console`
-
-### Tools
-
-`Android Studio` `VS Code` `Postman` `Figma` `Firebase CLI`
-
----
-
-## Education
-
-**Bachelor of Computer Science**
-Higher Technological Institute — 2020–2024
-
-**Flutter Mobile Application Development**
-Information Technology Institute (ITI)
-
-**Android Development Diploma**
-Route IT Training Center
+`CI/CD` `Flutter Flavors` `Shorebird` `Release Management` `Production Monitoring`
 
 ---
 
-## GitHub Statistics
+## My Engineering Philosophy
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahmoudyoussef3&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoudyoussef3&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</p>
+I believe great software should be as reliable internally as it is intuitive externally.
+
+| Principle | Approach |
+| --- | --- |
+| Architecture First | Build foundations that support long-term growth. |
+| Maintainability | Write readable, modular, and testable code. |
+| Performance | Optimize data access, rendering, and resource usage. |
+| Reliability | Handle failures and real-world edge cases thoughtfully. |
+| User Experience | Make complex functionality feel simple. |
+| Product Ownership | Think beyond implementation to business value. |
+| Continuous Improvement | Refactor, learn, and improve with every release. |
 
 ---
 
-## Let's Connect
+## Professional Journey
 
-I'm open to opportunities involving **Flutter development, mobile architecture, backend integration, native platform features, and building production applications at scale.**
+### Flutter Developer — Midas Misr
+**May 2025 – Present**
 
-<p align="center">
-  <a href="mailto:mahmoudyousse220@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/mahmoud-youssef-863b3b21a">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+Developing and maintaining production mobile applications, implementing business-critical features, integrating backend services, and contributing to application architecture and release management.
+
+### Flutter Developer Intern — RASID & Cellula Technologies
+**2024**
+
+Gained practical experience in mobile application development, software architecture, API integration, state management, and collaborative engineering workflows.
+
+---
+
+## Continuous Learning
+
+I'm continuously expanding my engineering capabilities beyond mobile development, with a focus on:
+
+- Advanced software architecture and system design.
+- Backend engineering with C# and .NET.
+- Scalable APIs and database design.
+- Automated testing and software quality.
+- CI/CD and production infrastructure.
+- AI-powered application experiences.
+
+---
+
+## Education & Professional Training
+
+| Qualification | Institution |
+| --- | --- |
+| Bachelor's Degree in Computer Science | Higher Technological Institute · 2020–2024 |
+| Flutter Mobile Application Development | Information Technology Institute (ITI) |
+| Android Development Diploma | Route IT Training Center |
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mahmoudyoussef3&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoudyoussef3&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+## Let's Build Something Meaningful
+
+I'm interested in opportunities where engineering excellence,
+product thinking, and meaningful user experiences come together.
+
+**Mobile Engineering · Software Architecture · Product Development**
+
+[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-youssef-863b3b21a)
+[![Email](https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmoudyousse220@gmail.com)
+
+---
+
+**Mahmoud Youssef**
+
+*Engineering with purpose. Building with quality.*
+
+</div>
