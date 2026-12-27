@@ -1,147 +1,228 @@
 <div align="center">
 
-<img src="assets/header.png" alt="Mahmoud Youssef — Mobile Application Engineer | Flutter, Dart, iOS and Android" width="100%" />
-
 # Mahmoud Youssef
 
-**Flutter Developer · Mobile Application Engineer**
+**Mobile Application Engineer | Flutter Developer**
+
+Flutter · Dart · iOS · Android · Software Architecture
+
+Building reliable mobile products, from technical design to production.
 
 Cairo, Egypt
 
-[LinkedIn](https://www.linkedin.com/in/mahmoud-youssef-863b3b21a) · [Email](mailto:mahmoudyousse220@gmail.com) · [GitHub](https://github.com/mahmoudyoussef3) · [Explore my work](#selected-product-work)
+[LinkedIn](https://www.linkedin.com/in/mahmoud-youssef-863b3b21a) • [Email](mailto:mahmoudyousse220@gmail.com) • [GitHub Repositories](https://github.com/mahmoudyoussef3?tab=repositories)
+
+[Selected Work](#selected-work) · [Technical Expertise](#technical-expertise) · [Engineering Approach](#engineering-approach) · [Experience](#professional-experience)
 
 </div>
 
-| Professional experience | Published mobile apps | Platforms |
+---
+
+| Experience | Published Applications | Platforms |
 | :---: | :---: | :---: |
 | **2+ years** | **5** | **iOS & Android** |
 
-## About me
+## About Me
 
-I'm a Flutter developer with production experience building and maintaining mobile products for iOS and Android. I focus on turning complex business requirements into reliable, intuitive applications, with particular attention to architecture, performance, and long-term maintainability.
+I'm a **Flutter Developer and Mobile Application Engineer** focused on building maintainable, scalable mobile software that solves real business problems.
 
-At **Midas Misr**, I contribute to customer-facing products and business-critical features, including service booking, payments, notifications, native integrations, and production releases.
+At **Midas Misr**, I develop and maintain production applications, working on service booking, payments, authentication, notifications, native platform capabilities, and application delivery.
 
-My experience spans the mobile development lifecycle, from feature design and backend integration to monitoring, debugging, deployment, and ongoing maintenance.
+My experience spans the full mobile development lifecycle: designing feature architecture, integrating backend services, implementing user journeys, handling edge cases, debugging issues, and maintaining released applications. I care about code quality, product reliability, and building experiences that remain useful as requirements evolve.
 
-## Selected product work
+**Currently:** expanding my backend engineering knowledge with C# and .NET, while continuing to specialize in Flutter and mobile software architecture.
 
-These are applications and platforms I've contributed to, spanning Islamic knowledge, home services, transportation, and renovation planning.
+## Selected Work
 
-### Mishkat | مشكاة
+| Product | Domain | Explore |
+| --- | --- | --- |
+| [Mishkat](#mishkat) | Islamic knowledge & worship | [Google Play](https://play.google.com/store/apps/details?id=com.mishkat_almasabih.app) · [Code](https://github.com/mahmoudyoussef3/mishkat_alahadith) |
+| [Midas Misr](#midas-misr) | Home services marketplace | [Google Play](https://play.google.com/store/apps/details?id=me.edarti.buyer) · [App Store](https://apps.apple.com/eg/app/midas-misr-home-services/id6737030109) |
+| [Easy Way Transportation](#easy-way-transportation-ewt) | Transportation ecosystem | [Project overview](#easy-way-transportation-ewt) |
+| [Moona W Ogra](#moona-w-ogra) | Renovation & cost estimation | [Google Play](https://play.google.com/store/apps/details?id=com.midasmisr.moonaogra) · [App Store](https://apps.apple.com/eg/app/moona-w-ogra/id6747337487) |
+| [CaffeeGo](#caffeego) | Ordering & administration | [Code](https://github.com/mahmoudyoussef3/CaffeeGo) |
 
-[![Mishkat — original application artwork, Quran reading, 51,000+ Hadiths, 18 Hadith books and 132 Adhkar sections](assets/mishkat.png)](https://play.google.com/store/apps/details?id=com.mishkat_almasabih.app)
+### Mishkat
 
-**Published Android app · Arabic-first Islamic knowledge and worship companion**
+**Published Android application | Arabic-first Islamic knowledge and worship companion — مشكاة**
 
-A mobile experience bringing Quran reading, a comprehensive Hadith library, daily worship tools, and offline access together in one application.
+Mishkat brings Quran reading, Hadith study, and daily worship tools together through a modern Arabic-first mobile experience.
 
-- Quran reading with interactive Tajweed, related verses, and downloadable recitations.
-- A library of 51,000+ Hadiths across 18 books, with search and explanations.
-- Serag AI assistant, bookmarks, daily reminders, prayer times, Qiblah, and native Android home-screen widgets.
-- Offline content access, Arabic RTL support, and Firebase monitoring.
+| Hadith library | Hadith books | Adhkar sections |
+| :---: | :---: | :---: |
+| **51,000+ Hadiths** | **18 books** | **132 sections** |
 
-`Flutter` · `Dart` · `Clean Architecture` · `Cubit` · `Hive` · `Firebase` · `Native Android`
+**Engineering highlights**
 
-**Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.mishkat_almasabih.app) · [Source repository](https://github.com/mahmoudyoussef3/mishkat_alahadith) · [Official website](https://hadith-shareef.com/islamic-library)
+- Offline-capable content and optimized local data access for a large Islamic library.
+- Quran reading with interactive Tajweed, related verses, downloadable recitations, and search.
+- Native Android home-screen widgets, notification scheduling, prayer times, and Qiblah.
+- Serag AI assistant, bookmarks, RTL interfaces, and production monitoring.
 
-### Midas Misr — Home Services
+**Architecture:** Feature-first Clean Architecture with BLoC/Cubit, dependency injection, and separated domain, data, and presentation layers.
 
-[![Midas Misr — home services marketplace supporting 7,000+ workers and 100+ agents, conceptual service workflow](assets/midas.png)](https://play.google.com/store/apps/details?id=me.edarti.buyer)
+**Stack:** `Flutter` `Dart` `Cubit` `Hive` `Firebase` `FCM` `Native Android`
 
-**Company product · Published on iOS and Android**
+[Google Play](https://play.google.com/store/apps/details?id=com.mishkat_almasabih.app) · [Source code](https://github.com/mahmoudyoussef3/mishkat_alahadith) · [Project website](https://hadith-shareef.com/islamic-library)
 
-A marketplace connecting households with service professionals and supporting a network of more than 7,000 workers across 100+ agents.
+<!-- Add approved original Mishkat screenshots here when available. -->
 
-My contributions cover customer authentication, service discovery and booking, payment integrations, push notifications, real-time updates, application maintenance, and release workflows.
+### Midas Misr
 
-`Flutter` · `Firebase` · `Firestore` · `FCM` · `Crashlytics` · `REST APIs` · `Payments`
+**Production company product | iOS & Android**
 
-**Explore:** [Google Play](https://play.google.com/store/apps/details?id=me.edarti.buyer) · [App Store](https://apps.apple.com/eg/app/midas-misr-home-services/id6737030109)
+A home-services marketplace connecting customers with service professionals. The platform supports a network of **7,000+ workers across 100+ agents**.
+
+**My contributions**
+
+- Customer authentication, account management, service discovery, and booking workflows.
+- Payment integration and transaction-related user experiences.
+- Firebase services, real-time updates, push notifications, and crash monitoring.
+- Production debugging, ongoing maintenance, and application release workflows.
+
+**Engineering focus:** reliably integrating multiple services into cohesive customer journeys while maintaining a live mobile codebase.
+
+**Stack:** `Flutter` `Dart` `Firebase` `Firestore` `FCM` `Crashlytics` `REST APIs`
+
+[Google Play](https://play.google.com/store/apps/details?id=me.edarti.buyer) · [App Store](https://apps.apple.com/eg/app/midas-misr-home-services/id6737030109)
+
+<!-- Add approved original Midas Misr screenshots here when available. -->
 
 ### Easy Way Transportation (EWT)
 
-![EWT conceptual platform diagram connecting client app, captain app, office dashboard and platform owner dashboard](assets/ewt.png)
+**Multi-application transportation and SaaS platform**
 
-**Multi-application transportation platform**
+EWT connects passengers, drivers, transportation offices, and platform administrators through four coordinated applications.
 
-An integrated ecosystem for passengers, captains, transportation offices, and platform administrators.
-
-| Application | Purpose |
+| Application | Responsibilities |
 | --- | --- |
-| Client app | Trip discovery, seat reservations, payments, and live tracking |
-| Captain app | Trip operations, GPS tracking, and passenger management |
-| Office dashboard | Route, trip, reservation, and office operations |
-| Platform owner dashboard | Platform administration and SaaS workflows |
+| Client app | Trip discovery, seat selection, booking, payment, and live tracking |
+| Captain app | Trip operations, passenger management, and GPS tracking |
+| Office dashboard | Routes, trips, booking operations, and office administration |
+| Platform owner dashboard | Platform administration and subscription management |
 
-Engineering focus: multi-office access, booking lifecycle, real-time location, role-based permissions, office-scoped data, payments, and subscriptions.
+**Engineering focus**
 
-`Flutter` · `Dart` · `Clean Architecture` · `Cubit` · `REST APIs` · `GPS` · `Firebase`
+- Booking and reservation lifecycle, including real-time trip updates.
+- Captain location sharing, GPS tracking, and connection recovery.
+- Payment, notification, and subscription workflows across applications.
+- Application integrations with role-based access and office-scoped data.
+
+**Stack:** `Flutter` `Dart` `Clean Architecture` `Cubit` `REST APIs` `Firebase` `GPS` `Google Maps`
+
+<!-- Add a public, sanitized EWT technical case study and approved screenshots here when available. -->
 
 ### Moona W Ogra
 
-[![Moona W Ogra — home finishing and budgeting, conceptual renovation workflow](assets/moona.png)](https://play.google.com/store/apps/details?id=com.midasmisr.moonaogra)
+**Production company product | iOS & Android**
 
-**Company product · Published on iOS and Android**
+A home-finishing platform helping homeowners plan renovations, calculate expected costs, and make informed budgeting decisions.
 
-A home renovation platform that helps homeowners estimate finishing expenses, organize renovation stages, and make more informed budgeting decisions.
+**My contributions**
 
-My work includes mobile feature implementation, dynamic business calculations, user-oriented workflows, and API integrations.
+- Mobile feature implementation and dynamic cost calculations.
+- Translating renovation requirements into structured, user-friendly workflows.
+- Integrating backend APIs and maintaining consistent application behavior.
 
-`Flutter` · `Dart` · `REST APIs` · `Firebase`
+**Stack:** `Flutter` `Dart` `REST APIs` `Firebase`
 
-**Explore:** [Google Play](https://play.google.com/store/apps/details?id=com.midasmisr.moonaogra) · [App Store](https://apps.apple.com/eg/app/moona-w-ogra/id6747337487)
+[Google Play](https://play.google.com/store/apps/details?id=com.midasmisr.moonaogra) · [App Store](https://apps.apple.com/eg/app/moona-w-ogra/id6747337487)
 
-## Technical expertise
+<!-- Add approved original Moona W Ogra screenshots here when available. -->
 
-| Area | Technologies & practices |
+### CaffeeGo
+
+**Public portfolio project | Customer and admin application**
+
+A Flutter coffee-shop application demonstrating an end-to-end ordering experience alongside administrative tools.
+
+**Engineering highlights**
+
+- Customer authentication, product discovery, shopping cart, and order management.
+- Online and cash payment workflows, order notifications, and QR-code features.
+- Administrative product, category, order, and user management with sales analytics.
+- Clean Architecture, Cubit, and Firebase-backed services.
+
+**Stack:** `Flutter` `Dart` `Cubit` `Firebase` `Hive` `SharedPreferences`
+
+[Source code and project documentation](https://github.com/mahmoudyoussef3/CaffeeGo)
+
+<!-- Add original CaffeeGo screenshots here when available. -->
+
+## Technical Expertise
+
+| Domain | Technologies & practices |
 | --- | --- |
-| **Mobile engineering** | Flutter, Dart, iOS, Android, native Android SDK, platform channels, home-screen widgets, responsive UI |
-| **Architecture** | Clean Architecture, SOLID, OOP, feature-first organization, MVVM, dependency injection, repository pattern |
+| **Mobile development** | Flutter, Dart, iOS, Android, Android SDK, native platform channels, home-screen widgets |
+| **Software architecture** | Clean Architecture, SOLID, OOP, design patterns, MVVM, dependency injection, repository pattern, feature-first architecture |
 | **State management** | BLoC, Cubit, Provider |
-| **Backend & cloud integration** | REST APIs, Dio, Retrofit, Firebase Auth, Firestore, Storage, Supabase, PostgreSQL |
-| **Payments & device features** | Stripe, Paymob, Google Maps, GPS, location services, Gemini AI |
-| **Offline & local data** | Hive, SQLite, SharedPreferences, secure storage |
+| **APIs & networking** | REST APIs, Dio, Retrofit, integration workflows |
+| **Backend & cloud** | Firebase Authentication, Firestore, Storage, Supabase, PostgreSQL |
+| **Payments & location** | Stripe, Paymob, Google Maps, GPS, location services |
+| **Local storage** | Hive, SQLite, SharedPreferences, Flutter Secure Storage |
 | **Notifications & monitoring** | FCM, local and scheduled notifications, Crashlytics, Analytics |
-| **Delivery & tooling** | Git, GitHub Actions, Fastlane, Shorebird, Flutter flavors, App Store Connect, Google Play Console, Postman |
+| **AI integration** | Gemini AI and AI-powered application features |
+| **Delivery & developer tooling** | Git, GitHub Actions, Fastlane, Shorebird, Flutter flavors, App Store Connect, Google Play Console, Postman |
 
-## How I engineer products
+**Currently developing:** C#, .NET, backend APIs, database design, and system design.
 
-- **Architecture that evolves:** separate business rules, data access, and presentation into maintainable, feature-oriented modules.
-- **Reliability by design:** handle errors, offline conditions, lifecycle transitions, and real-world edge cases.
-- **Product thinking:** consider the complete user journey and business requirements, not just individual screens.
-- **Ownership through release:** monitor, debug, optimize, and maintain applications after delivery.
+## Engineering Approach
 
-I'm also developing my backend engineering skills with **C# and .NET**, with an interest in API design, databases, and software architecture.
+I aim to build applications that remain reliable under real usage and maintainable as products grow.
 
-## Professional experience
+| Focus | How I apply it |
+| --- | --- |
+| Architecture | Separate business logic, presentation, and data access; organize features around their responsibilities. |
+| Reliability | Handle failures, offline conditions, permission changes, and application lifecycle transitions. |
+| Performance | Use efficient data access, caching, pagination, and responsive rendering where appropriate. |
+| Quality | Favor clear contracts, testable components, predictable state transitions, and systematic debugging. |
+| Delivery | Consider build environments, release workflows, monitoring, and post-release maintenance. |
+| Product thinking | Evaluate features against real customer journeys and business requirements, not just screen completion. |
 
-**Flutter Developer — Midas Misr**  
-May 2025 – Present
+**Explore implementation:** [Mishkat repository](https://github.com/mahmoudyoussef3/mishkat_alahadith) · [CaffeeGo repository](https://github.com/mahmoudyoussef3/CaffeeGo)
 
-Developing and maintaining production mobile applications, integrating services, building business-critical features, and contributing to architecture, performance, and release management.
+## Professional Experience
 
-**Flutter Developer Intern — RASID & Cellula Technologies**  
-2024–2025
+### Flutter Developer — Midas Misr
+**May 2025 – Present**
 
-Built mobile features and gained practical experience in API integration, modular application design, state management, and collaborative development.
+Develop and maintain production mobile applications for iOS and Android, implement business-critical workflows, collaborate on backend integrations, and contribute to architecture, reliability, and release management.
 
-## Education & training
+### Flutter Developer Intern — RASID
+**December 2024 – March 2025**
 
-- B.Sc. Computer Science — Higher Technological Institute (2020–2024)
-- Flutter Mobile Application Development — Information Technology Institute (ITI)
-- Android Development Diploma — Route IT Training Center
+Worked on Flutter mobile features, API integrations, state management, and modular application architecture.
+
+### Flutter Developer Intern — Cellula Technologies
+**September 2024 – November 2024**
+
+Gained practical experience in Flutter application development, real-world project workflows, and collaborative software development.
+
+## Education & Training
+
+| Qualification | Institution |
+| --- | --- |
+| B.Sc. Computer Science (2020–2024) | Higher Technological Institute |
+| Flutter Mobile Application Development | Information Technology Institute (ITI) |
+| Android Development Diploma | Route IT Training Center |
+
+## Public Repositories
+
+- **[Mishkat](https://github.com/mahmoudyoussef3/mishkat_alahadith)** — Production Islamic mobile application with offline content, modular architecture, and native capabilities.
+- **[CaffeeGo](https://github.com/mahmoudyoussef3/CaffeeGo)** — Customer and administration workflows for a coffee-shop application.
+
+[Browse all public repositories](https://github.com/mahmoudyoussef3?tab=repositories)
 
 ---
 
 <div align="center">
 
-## Let's connect
+## Let's Connect
 
-Open to opportunities in **Flutter development, mobile engineering, software architecture, and product development.**
+Open to opportunities in **mobile application engineering, Flutter development, software architecture, and product development.**
 
-[LinkedIn](https://www.linkedin.com/in/mahmoud-youssef-863b3b21a) · [Email me](mailto:mahmoudyousse220@gmail.com) · [Explore repositories](https://github.com/mahmoudyoussef3?tab=repositories)
-
-**Engineering with purpose. Building with quality.**
+[LinkedIn](https://www.linkedin.com/in/mahmoud-youssef-863b3b21a) · [Email](mailto:mahmoudyousse220@gmail.com) · [GitHub](https://github.com/mahmoudyoussef3)
 
 </div>
+
+<!-- Add the verified personal portfolio and CV links to the header and contact section when provided. -->
